@@ -8,6 +8,10 @@ An MCP server that provides full text search for code declarations. Uses SQLite 
 - Universal Ctags 6.2.0
 - SQLite with FTS5 support (included in Python 3.13)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/osinmv-funciton-lookup-mcp).
+
 ## Installation
 
 ```bash
